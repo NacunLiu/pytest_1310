@@ -1,0 +1,92 @@
+﻿2000H-2001H,0,Total Current: Acurev 1300,float,R,,2
+2002H-2003H,1,Phase A Current: Acurev 1300,float,R,,2
+2004H-2005H,2,Phase B Current: Acurev 1300,float,R,,2
+2006H-2007H,3,Phase C Current: Acurev 1300,float,R,,2
+2008H-2009H,4,Phase Average Voltage: Acurev 1300,float,R,,2
+200AH-200BH,5,Phase A Voltage: Acurev 1300,float,R,,2
+200CH-200DH,6,Phase B Voltage: Acurev 1300,float,R,,2
+200EH-200FH,7,Phase C Voltage: Acurev 1300,float,R,,2
+2001H-2011H,8,Line Average Voltage: Acurev 1300,float,R,,2
+2012H-2013H,9,Line AB Voltage: Acurev 1300,float,R,,2
+2014H-2015H,10,Line BC Voltage: Acurev 1300,float,R,,2
+2016H-2017H,11,Line CA Voltage: Acurev 1300,float,R,,2
+2018H-2019H,12,Frequency,float,R,,2
+201AH-201BH,13,Total Active Power: Acurev 1300,float,R,,2
+201CH-201DH,14,Phase A Active Power: Acurev 1300,float,R,,2
+201EH-201FH,15,Phase B Active Power: Acurev 1300,float,R,,2
+2020H-2021H,16,Phase C Active Power: Acurev 1300,float,R,,2
+2022H-2023H,17,Total Apparent Power: Acurev 1300,float,R,,2
+2024H-2025H,18,Phase A Apparent Power: Acurev 1300,float,R,,2
+2026H-2027H,19,Phase B Apparent Power: Acurev 1300,float,R,,2
+2028H-2029H,20,Phase C Apparent Power: Acurev 1300,float,R,,2
+202AH-202BH,21,Total Reactive Power: Acurev 1300,float,R,,2
+202CH-202DH,22,Phase A Reactive Power: Acurev 1300,float,R,,2
+ 202EH-,23,Phase B Reactive Power: Acurev 1300,float,R,,2
+202FH,,,,,,
+2030H-2031H,24,Phase C Reactive Power: Acurev 1300,float,R,,2
+2032H-2033H,,Power Factor,float,R,,2
+2034H-2035H,,PF phase A,float,R,,2
+2036H-2037H,,PF phase B,float,R,,2
+2038H-2039H,,PF phase C,float,R,,2
+203AH-203BH,,V1/V1,float,R,,2
+203CH-203DH,,phase angle of V2 to V1 V1/,float,R,,2
+,,V2(3$4),,,,
+,,phase angle of V23 to V12,,,,
+,,V12/V23(3$3),,,,
+203EH-203FH,,phase angle of V3 to V1 V1/,float,R,,2
+,,V3(3$4),,,,
+,,phase angle of V31 to V12,,,,
+,,V12/V31 (3$3),,,,
+2040H-2041H,,phase angle of I1 to V1 V1/,float,R,,2
+,,I1(3$4),,,,
+,,phase angle of I1 to V12,,,,
+,,V12/I1 (3$3),,,,
+2042H-2043H,,phase angle of I2 to V1 V1/,float,R,,2
+,,I2(3$4),,,,
+,,phase angle of I2 to V12,,,,
+,,V12/I2 (3$3),,,,
+2044H-2045H,,phase angle of I3 to V1 V1/,float,R,,2
+,,I3(3$4),,,,
+,,phase angle of I3 to V12,,,,
+,,V12/I3 (3$3),,,,
+2046H-2047H,,Total Active Energy Exported: Acurev 1300  ,,R/W,0-999999999 Wh,2
+2048H-2049H,,Total Active Energy Exported in Phase A: Acurev 1300,float,R/W,0-999999999 Wh,2
+204AH-204BH,,Total Active Energy Exported in Phase B: Acurev 1300,float,R/W,0-999999999 Wh,2
+204CH-204DH,,Total Active Energy Exported in Phase C: Acurev 1300,acc32,R/W,0-999999999 Wh,2
+204EH-204FH,,Total Active Energy Imported: Acurev 1300 ,acc32,R/W,0-999999999 Wh,2
+2050H-2051H,,Total Active Energy Imported in Phase A: Acurev 1300,acc32,R/W,0-999999999 Wh,2
+2052H-2053H,,Total Active Energy Imported in Phase B: Acurev 1300,acc32,R/W,0-999999999 Wh,2
+2054H-2055H,,Total Active Energy Imported in Phase C: Acurev 1300,acc32,R/W,0-999999999 Wh,2
+2056H-2057H,,Total Apparent Power Exported: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+2058H-2059H,,Total Apparent Power Exported in Phase A: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+205AH-205BH,,Total Apparent Power Exported in Phase B: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+205CH-205DH,,Total Apparent Power Exported in Phase C: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+205EH-205FH,,Total Apparent Power Imported: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+2060H-2061H,,Total Apparent Power Imported in Phase A: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+2062H-2063H,,Total Apparent Power Imported in Phase B: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+2064H-2065H,,Total Apparent Power Imported in Phase C: Acurev 1300,acc32,R/W,0-999999999 Vah,2
+2066H-2067H,,Total Reactive Imported Q1: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2068H-2069H,,Total Reactive Imported Q1 Phase A: Acurev 1300,acc32,R/W,0-999999999 varh,2
+206AH-206BH,,Total Reactive Imported Q1 Phase B: Acurev 1300,acc32,R/W,0-999999999 varh,2
+206CH-206DH,,Total Reactive Imported Q1 Phase C: Acurev 1300,acc32,R/W,0-999999999 varh,2
+206EH-206FH,,Total Reactive Imported Q2: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2070H-,,Total Reactive Imported Q2 Phase A: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2071H,,,,,,
+2072H-,,Total Reactive Imported Q2 Phase B: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2073H,,,,,,
+2074H-,,Total Reactive Imported Q2 Phase C: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2075H,,,,,,
+2076H-,,Total Reactive Imported Q3: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2077H,,,,,,
+2078H-,,Total Reactive Imported Q3 Phase A: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2079H,,,,,,
+207AH-207BH,,Total Reactive Imported Q3 Phase B: Acurev 1300,acc32,R/W,0-999999999 varh,2
+207CH-207DH,,Total Reactive Imported Q3 Phase C: Acurev 1300,acc32,R/W,0-999999999 varh,2
+207EH-,,Total Reactive Imported Q4: Acurev 1300,acc32,R/W,0-999999999 varh,2
+207FH,,,,,,
+2080H-,,Total Reactive Imported Q4 Phase A: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2081H,,,,,,
+2082H-,,Total Reactive Imported Q4 Phase B: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2083H,,,,,,
+2084H-,,Total Reactive Imported Q4 Phase C: Acurev 1300,acc32,R/W,0-999999999 varh,2
+2085H,,,,,,
